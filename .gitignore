@@ -1,7 +1,0 @@
-node_modules/
-services/web/node_modules/
-services/web/dist/
-server/dist/
-.env
-.env.*
-*.log
